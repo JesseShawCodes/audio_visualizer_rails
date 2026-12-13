@@ -323,7 +323,7 @@ Items are mapped to later phases. Phase 1 does not implement them.
 | `yarn audit` | **Findings** — 44 vulns (6 low / 22 moderate / 16 high), mostly transitive test tooling |
 | `docker compose up --build` | **FAIL** — Debian apt 404 while building `ruby:3.4.7-slim` base packages |
 | `bin/rails test` / Brakeman / bundler-audit via Compose | **Blocked** by Docker build failure |
-| Host Ruby `3.4.7` | Not preinstalled; install attempted during audit for follow-up |
+| Host Ruby `3.4.7` | Not preinstalled; `rbenv install 3.4.7` **failed to compile** on macOS 26.7.1/arm64 during audit |
 
 ### Environment notes
 

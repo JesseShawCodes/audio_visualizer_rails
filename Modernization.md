@@ -1,5 +1,7 @@
 Audio Visualizer Rails — Modernization Roadmap
 
+> **Living docs:** Phase tracking and audit deliverables are maintained under [`documentation/`](./documentation/modernization-roadmap.md). Phase 1 audit: [`documentation/modernization/phase-1-audit.md`](./documentation/modernization/phase-1-audit.md).
+
 I’d approach this as a phased modernization project rather than a complete rewrite.
 
 The goal would be to turn Audio Visualizer Rails into a modern, maintainable Rails application while preserving its original purpose: creating interesting visual experiences from audio.
